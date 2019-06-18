@@ -1,1 +1,8 @@
-Welcome to the vk_bot_wiki wiki!
+# Добро пожаловать в инструкцию по использованию нашего бота!
+
+Я надеюсь, что вы будете внимательно читать, чтобы часть ваших вопросов отпала при прочтении.
+
+[Примеры команд](https://github.com/thehighestmath/vk_bot_wiki/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%BA%D0%BE%D0%BC%D0%BC%D0%B0%D0%BD%D0%B4)
+
+***
+© thehighestmath
