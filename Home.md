@@ -1,10 +1,20 @@
-# Добро пожаловать в инструкцию по использованию нашего бота!
+# Добро пожаловать
 
-Я надеюсь, что вы будете внимательно читать, чтобы часть ваших вопросов отпала при прочтении.
+##### Q -- Question -- Вопрос
 
-* [Что такое бот и зачем он нужен?](https://github.com/thehighestmath/vk_bot_wiki/wiki/%D0%A7%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%B1%D0%BE%D1%82-%D0%B8-%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BE%D0%BD-%D0%BD%D1%83%D0%B6%D0%B5%D0%BD%3F)
+##### A -- Answer -- Ответ
+***
 
-* [Примеры команд](https://github.com/thehighestmath/vk_bot_wiki/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%BA%D0%BE%D0%BC%D0%BC%D0%B0%D0%BD%D0%B4)
+[Сканирование количества сообщений, отправленных учениками в беседах во ВКонтакте](https://github.com/thehighestmath/scan_chat_info)
+
+__Q:__ Зачем он нужен?
+
+__A:__ Чтобы оценивать уровень активности детей в беседе
+
+***
+
+[Сканирование рекламного кабинета во ВКонтакте и senler'e](https://github.com/thehighestmath/marketing_vk_senler)
+
 
 ***
 © thehighestmath
