@@ -1,24 +1,14 @@
 # Добро пожаловать
 
-##### Q -- Question -- Вопрос
+### [Боты](https://github.com/thehighestmath/vk_bot_wiki/wiki/%D0%91%D0%BE%D1%82%D1%8B)
 
-##### A -- Answer -- Ответ
-***
+### [Автоматизация CRM системы BlueSales](https://github.com/thehighestmath/vk_bot_wiki/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-CRM-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B-BlueSales)
 
-[Сканирование количества сообщений, отправленных учениками в беседах во ВКонтакте](https://github.com/thehighestmath/scan_chat_info)
 
-__Q:__ Зачем он нужен?
-
-__A:__ Чтобы оценивать уровень активности детей в беседе
-
-***
-
-[Сканирование рекламного кабинета во ВКонтакте и senler'e](https://github.com/thehighestmath/marketing_vk_senler)
-
-__Q:__ Зачем он нужен?
-
-__A:__ Чтобы следить за количеством показов рекламных объявлений, потраченных средств, остатком рекламного бюджета. Смотреть сколько новых подписок пришло в senler. Всё в одном месте -- удобно
 
 ***
 © thehighestmath
+
+https://vk.com/id103360899
+
 ##### 17.06.2020
